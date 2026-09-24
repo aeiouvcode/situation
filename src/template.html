@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src %SCRIPT_HASH%; style-src %STYLE_HASH%; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F2EEE6">
+<title>Situation</title>
+<style>%STYLE%</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <div class="brand" id="brand">Situation</div>
+    <span class="tag" id="sampleTag">Sample data</span>
+    <span class="spacer"></span>
+    <button class="btn" id="importBtn" type="button">Load data</button>
+  </header>
+  <section class="hero">
+    <div class="eyebrow" id="heroLabel"></div>
+    <div class="big" id="heroValue"></div>
+    <div class="sub" id="heroSub"></div>
+  </section>
+  <section class="card">
+    <div class="chart-head">
+      <h2>Revenue over time</h2>
+      <div class="toggles">
+        <button class="tog" id="tFc" type="button" aria-pressed="true"><span class="knob"></span>Forecast</button>
+        <button class="tog" id="tLog" type="button" aria-pressed="false"><span class="knob"></span>Log</button>
+      </div>
+    </div>
+    <div id="chart"></div>
+    <div class="note" id="chartNote"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+  <div class="row2">
+    <section class="card detail" id="detail"></section>
+    <section class="sec" id="metricsSec">
+      <div class="sec-title"><h3>Signals</h3></div>
+      <div class="metrics" id="metrics"></div>
+    </section>
+  </div>
+  <footer class="foot">
+    <button class="btn solid" id="importBtn2" type="button">Load CSV</button>
+    <button class="btn" id="exportBtn" type="button">Download CSV</button>
+    <button class="btn" id="forget" type="button">Forget saved data</button>
+    <div class="priv">Everything stays on this device. No network calls. Loaded data is encrypted with your passphrase (AES-GCM) before it's stored in this browser. Drop a CSV anywhere on the page to load it.</div>
+  </footer>
+</main>
+<input type="file" id="file" accept=".csv,text/csv,text/plain" hidden>
+<div class="drop" id="drop">Drop your CSV</div>
+<div class="toast" id="toast"></div>
+<dialog id="saveDlg"><form id="saveForm">
+  <h3>Keep it on this device</h3>
+  <p>Set a passphrase. Your numbers are encrypted before they're stored in this browser, and you'll need it to open them next time. It can't be recovered.</p>
+  <input type="password" id="savePass" autocomplete="new-password" placeholder="Passphrase">
+  <div class="err" id="saveErr"></div>
+  <div class="acts"><button class="btn" id="saveSession" type="button">Just this session</button><button class="btn solid" id="saveDo" type="button">Encrypt &amp; save</button></div>
+</form></dialog>
+<dialog id="unlockDlg"><form id="unlockForm">
+  <h3>Unlock your data</h3>
+  <p>Your saved numbers are encrypted on this device.</p>
+  <input type="password" id="unlockPass" autocomplete="current-password" placeholder="Passphrase">
+  <div class="err" id="unlockErr"></div>
+  <div class="acts"><button class="btn" id="unlockSample" type="button">View sample</button><button class="btn solid" id="unlockDo" type="button">Unlock</button></div>
+</form></dialog>
+<!-- Default data. Edit this block directly, or use "Load CSV" to import a private file (kept encrypted in this browser). -->
+<script type="text/csv" id="data">
+%DATA%</script>
+<script>%SCRIPT%</script>
+</body>
+</html>

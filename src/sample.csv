@@ -1,0 +1,83 @@
+# title=Situation
+# currency=$
+# as_of=2026-09
+# SAMPLE DATA - invented numbers. Replace with your own. kind: revenue | gain | cost | metric. Yearly values; the as_of year is year-to-date.
+year,kind,name,value
+2015,cost,Hosting & tools,1300
+2015,metric,Sleep score,68
+2015,revenue,Lantern,3900
+2016,cost,Hosting & tools,2700
+2016,metric,Sleep score,66
+2016,revenue,Lantern,8600
+2017,cost,Hosting & tools,7400
+2017,metric,Sleep score,63
+2017,revenue,Lantern,14800
+2017,revenue,Tidebook,9000
+2018,cost,Hosting & tools,8800
+2018,metric,Sleep score,61
+2018,gain,Investments,3000
+2018,revenue,Lantern,17900
+2018,revenue,Tidebook,12700
+2019,cost,Hosting & tools,13800
+2019,metric,Sleep score,64
+2019,metric,Work hours / week,52
+2019,gain,Investments,6500
+2019,revenue,Lantern,25000
+2019,revenue,Quill Notes,6500
+2019,revenue,Tidebook,21300
+2020,cost,Hosting & tools,19900
+2020,metric,Sleep score,70
+2020,metric,Work hours / week,55
+2020,gain,Investments,14000
+2020,revenue,Lantern,29200
+2020,revenue,Quill Notes,14000
+2020,revenue,Tidebook,30600
+2021,cost,Hosting & tools,30000
+2021,metric,Sleep score,72
+2021,metric,Work hours / week,49
+2021,revenue,Frameshop,20300
+2021,gain,Investments,26000
+2021,revenue,Lantern,32100
+2021,revenue,Quill Notes,21200
+2021,revenue,Tidebook,47700
+2022,cost,Hosting & tools,30900
+2022,metric,Sleep score,69
+2022,metric,Work hours / week,46
+2022,revenue,Frameshop,36000
+2022,gain,Investments,-31000
+2022,revenue,Quill Notes,32200
+2022,revenue,Tidebook,79300
+2023,cost,Hosting & tools,51600
+2023,metric,Sleep score,74
+2023,metric,Work hours / week,44
+2023,revenue,Frameshop,67600
+2023,gain,Investments,38000
+2023,revenue,Parcel API,14600
+2023,revenue,Quill Notes,33800
+2023,revenue,Tidebook,133000
+2024,cost,Hosting & tools,54200
+2024,metric,Sleep score,77
+2024,metric,Work hours / week,41
+2024,revenue,Frameshop,101200
+2024,gain,Investments,61000
+2024,revenue,Parcel API,31800
+2024,revenue,Quill Notes,48200
+2024,revenue,Tidebook,107300
+2025,cost,Hosting & tools,63700
+2025,metric,Sleep score,80
+2025,metric,Work hours / week,38
+2025,revenue,Frameshop,118600
+2025,gain,Investments,74000
+2025,revenue,Parcel API,60400
+2025,revenue,Quill Notes,50600
+2025,revenue,Sketchbook,16900
+2025,revenue,Tidebook,102000
+2026,cost,Hosting & tools,55200
+2026,metric,Sleep score,82
+2026,metric,Work hours / week,36
+2026,revenue,Frameshop,97200
+2026,gain,Investments,52000
+2026,revenue,Parcel API,95000
+2026,revenue,Quill Notes,42200
+2026,revenue,Sketchbook,33600
+2026,revenue,Tidebook,77200
