@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Kn8lQm84NImUbkhXJyM26SY5HNpkQsMlqPnpEi3q5Wc='; style-src 'sha256-CG6MXhx4lf+i92XGTq8E5Gs3JQRdUO5CpXtRH55jnSU='; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Kn8lQm84NImUbkhXJyM26SY5HNpkQsMlqPnpEi3q5Wc='; style-src 'sha256-ry1iD8ujq7V4MorTP0ZCl377aXy2oq+k2+1oC74NB8I='; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#F2EEE6">
 <title>Situation</title>
@@ -22,7 +22,7 @@ button,input{font:inherit;color:inherit}
 .top{display:flex;align-items:center;gap:10px;margin-bottom:26px}
 .brand{font-family:var(--serif);font-size:19px;letter-spacing:.01em}
 .brand i{font-style:normal;color:var(--accent)}
-.tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 8px;border-radius:999px}
+.tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 8px;border-radius:999px}
 .tag.hidden{display:none}
 .spacer{flex:1}
 .btn{border:1px solid var(--line2);background:transparent;border-radius:999px;padding:7px 13px;font-size:13px;cursor:pointer;transition:transform .25s var(--spring),background .2s}
@@ -31,7 +31,7 @@ button,input{font:inherit;color:inherit}
 .btn.solid{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .btn.solid:hover{background:#34302a}
 .hero{margin:0 2px 26px}
-.eyebrow{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.eyebrow{font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
 .big{font-family:var(--serif);font-size:56px;line-height:1.02;margin:8px 0 10px;font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.01em}
 .sub{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2)}
 .sub b{font-weight:600;font-variant-numeric:tabular-nums}
@@ -40,7 +40,7 @@ button,input{font:inherit;color:inherit}
 .chart-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
 .chart-head h2{font-family:var(--serif);font-weight:400;font-size:18px;margin:0}
 .toggles{display:flex;gap:6px;margin-left:auto}
-.tog{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2);border-radius:999px;padding:5px 11px 5px 7px;font-size:12.5px;background:transparent;cursor:pointer;transition:transform .25s var(--spring),background .2s,border-color .2s}
+.tog{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2);border-radius:999px;padding:5px 11px 5px 7px;font-size:13px;background:transparent;cursor:pointer;transition:transform .25s var(--spring),background .2s,border-color .2s}
 .tog:active{transform:scale(.93)}
 .tog .knob{width:22px;height:13px;border-radius:999px;background:var(--line2);position:relative;transition:background .2s}
 .tog .knob:after{content:"";position:absolute;top:2px;left:2px;width:9px;height:9px;border-radius:50%;background:#fff;transition:transform .3s var(--spring)}
@@ -49,15 +49,15 @@ button,input{font:inherit;color:inherit}
 .tog[aria-pressed=true] .knob:after{transform:translateX(9px)}
 #chart{position:relative;margin:4px -4px 0;touch-action:pan-y}
 #chart svg{display:block;overflow:visible}
-.axis{font-size:10.5px;fill:var(--muted);font-variant-numeric:tabular-nums}
+.axis{font-size:13px;fill:var(--muted);font-variant-numeric:tabular-nums}
 .grid line{stroke:var(--line);stroke-width:1}
 .zero{stroke:var(--line2)}
 .col{cursor:pointer}
 .sel-band{fill:var(--ink);opacity:.045}
-.bar-total{font-size:10.5px;fill:var(--ink2);font-variant-numeric:tabular-nums}
-.note{font-size:12px;color:var(--muted);margin-top:6px;min-height:0}
+.bar-total{font-size:13px;fill:var(--ink2);font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted);margin-top:6px;min-height:0}
 .legend{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 10px 5px 8px;font-size:12.5px;cursor:pointer;transition:transform .25s var(--spring),opacity .2s}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 10px 5px 8px;font-size:13px;cursor:pointer;transition:transform .25s var(--spring),opacity .2s}
 .chip:active{transform:scale(.93)}
 .chip .sw{width:10px;height:10px;border-radius:3px}
 .chip.off{opacity:.38}
@@ -77,14 +77,14 @@ button,input{font:inherit;color:inherit}
 .li.cost .v{color:var(--accent)}
 .metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .metric{padding:14px 14px 10px}
-.metric .mname{font-size:12px;color:var(--muted);letter-spacing:.02em;min-height:30px}
+.metric .mname{font-size:13px;color:var(--muted);letter-spacing:.02em;min-height:30px}
 .metric .mval{font-family:var(--serif);font-size:30px;line-height:1;margin:4px 0 2px;font-variant-numeric:tabular-nums}
-.metric .mdelta{font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.metric .mdelta{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
 .metric svg{display:block;width:100%;height:44px;margin-top:8px;overflow:visible}
-.metric .yr{font-size:11px;color:var(--muted)}
+.metric .yr{font-size:13px;color:var(--muted)}
 .sec-title{display:flex;align-items:baseline;gap:10px;margin:0 2px 10px}
 .foot{margin-top:28px;padding-top:18px;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.foot .priv{flex-basis:100%;font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.5}
+.foot .priv{flex-basis:100%;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.5}
 .drop{position:fixed;inset:0;background:rgba(242,238,230,.92);display:none;align-items:center;justify-content:center;font-family:var(--serif);font-size:24px;z-index:20;border:2px dashed var(--ink2);margin:10px;border-radius:22px}
 .drop.on{display:flex}
 dialog{border:1px solid var(--line2);border-radius:20px;background:var(--card);color:var(--ink);padding:22px 20px 18px;width:min(92vw,380px);box-shadow:0 30px 60px -20px rgba(40,30,15,.35)}
@@ -94,7 +94,7 @@ dialog p{font-size:13.5px;color:var(--ink2);line-height:1.5;margin:0 0 14px}
 dialog input[type=password]{width:100%;border:1px solid var(--line2);background:#fff;border-radius:12px;padding:11px 12px;font-size:15px;outline:none}
 dialog input[type=password]:focus{border-color:var(--ink)}
 dialog .acts{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
-dialog .err{color:var(--accent);font-size:12.5px;min-height:16px;margin-top:6px}
+dialog .err{color:var(--accent);font-size:13px;min-height:16px;margin-top:6px}
 .toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);font-size:13px;padding:9px 14px;border-radius:999px;opacity:0;transition:opacity .25s,transform .35s var(--spring);pointer-events:none;z-index:30}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (min-width:860px){
